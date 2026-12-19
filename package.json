@@ -1,0 +1,20 @@
+{
+  "name": "ratelimit",
+  "version": "1.0.0",
+  "description": "Offline API rate limiting analyzer: simulate token bucket, sliding window, leaky bucket, and fixed window algorithms with fairness metrics, burst detection, and distributed rate limiting simulation",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "ratelimit": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js serve --port 8060",
+    "serve": "node src/cli.js serve",
+    "test": "node --test tests/*.test.js",
+    "lint": "node --check src/server.js && node --check src/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
